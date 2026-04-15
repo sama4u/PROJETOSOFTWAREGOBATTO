@@ -1,0 +1,18 @@
+Prompt para o desenvolvimento do To-Do List:
+
+Atue como um arquiteto de software, preciso que desenvolva um "To-Do List" funcional que utilize "HTML" e "CSS", quero também que no processo de desenvolvimento você vá me explicando cada parte do código, pois sou um calouro na faculdade de "ADS", explique conceitos complexos, revise a lógica e aponte possíveis erros semânticos. Faça também em cada processo do código uma explicação do que cada parte faz.
+Esse "To-Do List" precisará de um "Campo de Entrada" que possua um local para digitar a descrição da tarefa, um "Seletor de Prioridade" que possua opções para definir urgência(Alta, Média e Baixa), uma "Lista de exibição" onde as tarefas aparecem dinamicamente, uma "Ação de conclusão" que vai ser uma forma de marcar a tarefa como finalizada, e "Estilização Condicional" que possuirá cores ou elementos que mudam conforme a prioridade.
+
+Prompt para correção e criação do arquivo "readme.md" no desenvolvimento do código:
+
+Preciso que faça comentários nas seções e explique cada parte do código para que fique fácil o entendimento, aproveite e crie um arquivo "readme.md" explicando todo o novo código
+
+Prompt para pedido de analise do código e solicitando a refatoração para utilização do site:
+
+Agora faça uma analise do código que você me entregou e busque melhorias de acessibilidade e organização e faça a refatoração do código para mim.
+
+
+Adição de novas opções para melhor navegação no site:
+
+Atue como um especialista em softwares e pegue este código de um "To-Do List" e adicione algumas coisas a mais para que ele fique mais completo, utilize a lógica que está no código e mantenha para a adição das demais funções que vou te falar; Coloque uma opção para que o usuário do código possa colocar data e horas para uma melhor resolução das tarefas, uma opção para adicionar pastas para que o usuário possa separar cada tarefa e encontrar outras mais facilmente, uma opção para mudança de cores das pastas e até mesmo das tarefas que o usuário registrar, preciso que o código fique perfeito e sem problemas visuais, se precisar faça analise e revisão para que tudo saia como eu espero que saia, aproveite também e faça uma nova aparência para todo o código, faça algo de facil visualização e com cores que possam agradar e prender quem for utilizar da ferramenta, essa alteração de front-end pode ser utilizada também já no código que eu estou te mandando. Aqui está o código atual:
+
